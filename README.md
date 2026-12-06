@@ -44,5 +44,7 @@ there, then copy it here. The app's address and redirect must stay equal to the
 values in that repository's `AppClient.kt`.
 
 `trixy-steps/index.html` is the short page that the document names as
-`client_uri`. Edit it here.
+`client_uri`. `trixy-steps/privacy.html` is the app's privacy policy, for the
+Play health apps declaration. Edit both here. Keep the policy true to the app:
+what it reads, where it sends it, and what it keeps.
 
