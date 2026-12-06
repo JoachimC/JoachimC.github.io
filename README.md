@@ -8,6 +8,7 @@ It holds no code and no keys.
 | Path | Address | Source |
 |---|---|---|
 | `ironload/` | `https://joachimc.github.io/ironload/` | generated, see below |
+| `trixy-steps/` | `https://joachimc.github.io/trixy-steps/` | copied, see below |
 | `index.html` | `https://joachimc.github.io/` | edit here |
 
 ## Search engines
@@ -33,3 +34,15 @@ To change a page, edit the Markdown in the IronLoad repository, then run:
     scripts/build-site.sh --publish /path/to/JoachimC.github.io
 
 Commit and push in both repositories.
+
+## Trixy Steps
+
+`trixy-steps/oauth-client.json` is the sign-in document of the Trixy Steps app.
+The Trixy identity service reads it when the app signs in. The source is
+`docs/oauth-client.json` in the private `trixy-steps` repository. Change it
+there, then copy it here. The app's address and redirect must stay equal to the
+values in that repository's `AppClient.kt`.
+
+`trixy-steps/index.html` is the short page that the document names as
+`client_uri`. Edit it here.
+

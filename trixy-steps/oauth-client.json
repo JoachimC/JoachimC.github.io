@@ -1,0 +1,9 @@
+{
+  "client_id": "https://joachimc.github.io/trixy-steps/oauth-client.json",
+  "client_name": "Trixy Steps",
+  "client_uri": "https://joachimc.github.io/trixy-steps/",
+  "redirect_uris": ["zone.quack.trixysteps:/oauth/callback"],
+  "token_endpoint_auth_method": "none",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"]
+}
