@@ -29,7 +29,7 @@ a { color: var(--link); }
 
 <h2>What the app reads</h2>
 <ul>
-<li>From Health Connect, the app reads one number for each day: your step total. It reads today and the two days before. After a break, such as when the phone was off, it also reads back to the last day it sent, up to 30 days. The first time, it reads the last 30 days.</li>
+<li>From Health Connect, the app reads one number for each day: your step total. Each check reads the last 30 days, today included.</li>
 <li>It asks for two Health Connect permissions: read steps, and read health data in the background. The background permission lets the app check for new steps every 15 minutes when it is not open.</li>
 <li>It reads no other health data, such as heart rate, sleep, weight or location.</li>
 </ul>
@@ -45,8 +45,8 @@ a { color: var(--link); }
 <h2>What the app keeps on the phone</h2>
 <ul>
 <li>Your sign-in tokens, encrypted with a key in the Android Keystore. Android backup does not copy them.</li>
-<li>The step totals it last sent for recent days, at most 30, so it sends a day again only when it changes.</li>
-<li>Each day's total from the last check, at most 31 days, and the time of the last sync, to show on the screen.</li>
+<li>The step totals it last sent for the last 30 days, so it sends a day again only when it changes.</li>
+<li>Each day's total from the last check, for the last 30 days, and the time of the last sync, to show on the screen.</li>
 </ul>
 <p>Android backup does not copy any of this. Uninstall the app to remove all of it.</p>
 
